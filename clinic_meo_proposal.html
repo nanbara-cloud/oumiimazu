@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>近江今津駅前メンタルクリニック様 MEO対策・口コミ管理サービスのご提案</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+        }
+        
+        /* ヘッダー */
+        .header {
+            background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+            color: #fff;
+            padding: 60px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .header .subtitle {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+        
+        .header .clinic-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+            border-top: 2px solid rgba(255,255,255,0.3);
+            padding-top: 20px;
+        }
+        
+        /* セクション共通 */
+        .section {
+            padding: 60px 30px;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            color: #2d3748;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #4a5568;
+            font-weight: 600;
+        }
+        
+        /* 現状分析セクション */
+        .current-status {
+            background-color: #fff;
+        }
+        
+        .status-box {
+            background-color: #f7fafc;
+            border-left: 5px solid #e53e3e;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+        
+        .status-box h3 {
+            color: #e53e3e;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        
+        .review-analysis {
+            background-color: #fff;
+            border: 2px solid #e2e8f0;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        
+        .review-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .review-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+        
+        .review-type {
+            display: inline-block;
+            padding: 5px 12px;
+            background-color: #fed7d7;
+            color: #c53030;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .review-type.possible {
+            background-color: #fef5e7;
+            color: #d69e2e;
+        }
+        
+        .review-text {
+            color: #4a5568;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        
+        /* 解決策セクション */
+        .solution {
+            background-color: #f7fafc;
+        }
+        
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .solution-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            border: 2px solid #e2e8f0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .solution-card h3 {
+            color: #4a5568;
+            font-size: 20px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .solution-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .solution-card li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 10px;
+            color: #4a5568;
+        }
+        
+        .solution-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #48bb78;
+            font-weight: bold;
+        }
+        
+        /* サービス内容 */
+        .service-content {
+            background-color: #fff;
+        }
+        
+        .service-box {
+            background-color: #f7fafc;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            border-left: 5px solid #4a5568;
+        }
+        
+        .service-box h3 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .service-detail {
+            background-color: #fff;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+        
+        .service-detail h4 {
+            color: #4a5568;
+            font-size: 16px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .service-detail ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .service-detail li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            color: #4a5568;
+        }
+        
+        .service-detail li:before {
+            content: "●";
+            position: absolute;
+            left: 5px;
+            color: #4a5568;
+        }
+        
+        /* 料金プラン */
+        .pricing {
+            background-color: #f7fafc;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .pricing-card {
+            background-color: #fff;
+            padding: 40px 30px;
+            border-radius: 8px;
+            border: 2px solid #e2e8f0;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #4a5568;
+            position: relative;
+        }
+        
+        .pricing-card.featured:before {
+            content: "おすすめ";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #4a5568;
+            color: #fff;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .pricing-title {
+            font-size: 20px;
+            color: #2d3748;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .pricing-amount {
+            font-size: 36px;
+            color: #4a5568;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .pricing-amount span {
+            font-size: 16px;
+            color: #718096;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            padding: 0;
+            margin-top: 25px;
+            text-align: left;
+        }
+        
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e2e8f0;
+            color: #4a5568;
+        }
+        
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+        
+        /* 口コミ削除サービス */
+        .review-deletion {
+            background-color: #fff;
+        }
+        
+        .warning-box {
+            background-color: #fffaf0;
+            border: 2px solid #ed8936;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .warning-box h3 {
+            color: #c05621;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        
+        .criteria-list {
+            background-color: #f7fafc;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .criteria-list h4 {
+            color: #2d3748;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .criteria-list ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .criteria-list li {
+            padding: 10px 0 10px 30px;
+            position: relative;
+            color: #4a5568;
+        }
+        
+        .criteria-list li:before {
+            content: "◆";
+            position: absolute;
+            left: 5px;
+            color: #4a5568;
+        }
+        
+        /* フロー */
+        .flow {
+            background-color: #f7fafc;
+        }
+        
+        .flow-steps {
+            margin-top: 30px;
+        }
+        
+        .flow-step {
+            display: flex;
+            margin-bottom: 30px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            flex-shrink: 0;
+            width: 60px;
+            height: 60px;
+            background-color: #4a5568;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-right: 25px;
+        }
+        
+        .step-content {
+            flex-grow: 1;
+        }
+        
+        .step-content h3 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .step-content p {
+            color: #4a5568;
+            line-height: 1.7;
+        }
+        
+        /* 実績 */
+        .achievements {
+            background-color: #fff;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 30px;
+            background-color: #f7fafc;
+            border-radius: 8px;
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            color: #4a5568;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #718096;
+            font-size: 16px;
+        }
+        
+        /* CTA */
+        .cta {
+            background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 30px;
+        }
+        
+        .cta h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 16px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #fff;
+            color: #2d3748;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        /* フッター */
+        .footer {
+            background-color: #2d3748;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .footer p {
+            opacity: 0.8;
+            font-size: 14px;
+        }
+        
+        /* レスポンシブ */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 24px;
+            }
+            
+            .header .subtitle {
+                font-size: 16px;
+            }
+            
+            .header .clinic-name {
+                font-size: 20px;
+            }
+            
+            .section {
+                padding: 40px 20px;
+            }
+            
+            .section-title {
+                font-size: 22px;
+            }
+            
+            .solution-grid,
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .flow-step {
+                flex-direction: column;
+            }
+            
+            .step-number {
+                margin-bottom: 15px;
+            }
+            
+            .pricing-amount {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- ヘッダー -->
+        <div class="header">
+            <div class="subtitle">MEO対策・Google口コミ管理サービス</div>
+            <h1>地域の患者様に選ばれる<br>クリニックへ</h1>
+            <div class="clinic-name">近江今津駅前メンタルクリニック 様</div>
+        </div>
+
+        <!-- 現状分析 -->
+        <div class="section current-status">
+            <h2 class="section-title">現状分析</h2>
+            <div class="status-box">
+                <h3>Google口コミの現状課題</h3>
+                <p>貴院のGoogle ビジネスプロフィールの口コミを分析したところ、以下の課題が確認されました。</p>
+            </div>
+            
+            <div class="review-analysis">
+                <h3 style="color: #2d3748; margin-bottom: 20px;">口コミ内容の分析</h3>
+                
+                <div class="review-item">
+                    <span class="review-type possible">削除対応検討可能</span>
+                    <p class="review-text">「電話で身長と体重を答えたところ鼻で笑われ『結構ありますね笑笑』などと人を見下した対応」</p>
+                    <p style="color: #718096; font-size: 14px; margin-top: 10px;">→ スタッフの具体的な言動を記載しており、名誉毀損・侮辱的表現の可能性</p>
+                </div>
+                
+                <div class="review-item">
+                    <span class="review-type">削除対応要検討</span>
+                    <p class="review-text">「医師は機嫌が悪いと怒鳴ります」「主治医の態度が最悪」</p>
+                    <p style="color: #718096; font-size: 14px; margin-top: 10px;">→ 具体性に乏しく、主観的評価のため削除は困難な可能性</p>
+                </div>
+                
+                <div class="review-item">
+                    <span class="review-type possible">削除対応検討可能</span>
+                    <p class="review-text">「『その程度でそんな診断おりないとおもうけど?』と言われた」</p>
+                    <p style="color: #718096; font-size: 14px; margin-top: 10px;">→ 医師の具体的発言を記載。医療の信頼性を損なう表現として対応検討</p>
+                </div>
+            </div>
+            
+            <div class="status-box" style="border-left-color: #4a5568; margin-top: 30px;">
+                <h3 style="color: #4a5568;">ポジティブな評価も</h3>
+                <p>「受付や看護師さんは凄く愛想もよく、寄り添ってくれる」「看護師の方は親身になってくれます」など、スタッフの対応については高評価のコメントも多数確認されています。</p>
+            </div>
+        </div>
+
+        <!-- 解決策 -->
+        <div class="section solution">
+            <h2 class="section-title">ご提案する解決策</h2>
+            <p style="color: #4a5568; margin-bottom: 30px; font-size: 16px;">貴院の信頼回復と新規患者様の獲得を実現する、包括的なデジタル対策をご提案いたします。</p>
+            
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <h3>MEO対策</h3>
+                    <ul>
+                        <li>Googleマップ検索での上位表示</li>
+                        <li>ビジネスプロフィールの最適化</li>
+                        <li>投稿機能の定期更新代行</li>
+                        <li>写真コンテンツの充実</li>
+                        <li>競合分析と差別化戦略</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>口コミ管理</h3>
+                    <ul>
+                        <li>不適切な口コミの精査・分析</li>
+                        <li>削除申請代行(Googleへの報告)</li>
+                        <li>オーナー返信の作成サポート</li>
+                        <li>ポジティブ口コミ獲得施策</li>
+                        <li>口コミモニタリング</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>評判管理</h3>
+                    <ul>
+                        <li>ネガティブ情報の早期発見</li>
+                        <li>クライシス対応サポート</li>
+                        <li>患者満足度向上施策</li>
+                        <li>スタッフ対応改善コンサル</li>
+                        <li>定期レポート提供</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- サービス内容 -->
+        <div class="section service-content">
+            <h2 class="section-title">サービス内容詳細</h2>
+            
+            <div class="service-box">
+                <h3>1. MEO対策サービス</h3>
+                <div class="service-detail">
+                    <h4>Googleビジネスプロフィール最適化</h4>
+                    <ul>
+                        <li>診療科目・診療時間などの基本情報の最適化</li>
+                        <li>クリニックの特徴・強みを伝える説明文作成</li>
+                        <li>適切なカテゴリー設定と属性情報の充実</li>
+                        <li>高品質な写真の選定・追加(内観・外観・スタッフ等)</li>
+                    </ul>
+                </div>
+                
+                <div class="service-detail">
+                    <h4>定期投稿・更新代行</h4>
+                    <ul>
+                        <li>月4回以上の定期投稿(診療情報、健康情報、お知らせ等)</li>
+                        <li>季節に応じたタイムリーな情報発信</li>
+                        <li>患者様へのメッセージ投稿</li>
+                        <li>写真付き投稿で視認性向上</li>
+                    </ul>
+                </div>
+                
+                <div class="service-detail">
+                    <h4>検索順位モニタリング</h4>
+                    <ul>
+                        <li>主要キーワードでの順位追跡</li>
+                        <li>競合クリニックとの比較分析</li>
+                        <li>月次レポートによる効果測定</li>
+                        <li>改善提案と戦略の見直し</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="service-box">
+                <h3>2. 口コミ管理・削除対応サービス</h3>
+                <div class="service-detail">
+                    <h4>口コミの精査・分析</h4>
+                    <ul>
+                        <li>全口コミの内容確認と分類</li>
+                        <li>削除可能性の法的観点からの評価</li>
+                        <li>Googleポリシー違反の判定</li>
+                        <li>優先順位をつけた対応計画の策定</li>
+                    </ul>
+                </div>
+                
+                <div class="service-detail">
+                    <h4>削除申請代行</h4>
+                    <ul>
+                        <li>Googleへの削除申請書類作成</li>
+                        <li>根拠資料の準備サポート</li>
+                        <li>申請手続きの完全代行</li>
+                        <li>進捗状況の定期報告</li>
+                        <li>再申請が必要な場合の追加対応</li>
+                    </ul>
+                </div>
+                
+                <div class="service-detail">
+                    <h4>オーナー返信サポート</h4>
+                    <ul>
+                        <li>適切な返信文の作成代行</li>
+                        <li>医療機関として適切な表現の確認</li>
+                        <li>炎上リスクを回避する文面調整</li>
+                        <li>ポジティブな印象を与える返信戦略</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 口コミ削除サービス詳細 -->
+        <div class="section review-deletion">
+            <h2 class="section-title">口コミ削除対応について</h2>
+            
+            <div class="warning-box">
+                <h3>⚠️ 重要な注意事項</h3>
+                <p>口コミ削除には法的根拠が必要です。単に「悪い評価だから」という理由では削除できません。Googleのポリシーに違反する内容、または法律上問題のある内容のみが削除対象となります。</p>
+                <p style="margin-top: 15px;">当社は現実的な見込みをお伝えし、透明性のある対応を心がけております。</p>
+            </div>
+            
+            <div class="criteria-list">
+                <h4>削除対応が可能な口コミの基準</h4>
+                <ul>
+                    <li><strong>虚偽の情報:</strong> 事実と異なる内容が明確に証明できる場合</li>
+                    <li><strong>誹謗中傷:</strong> 名誉毀損や侮辱に該当する表現</li>
+                    <li><strong>プライバシー侵害:</strong> 個人情報や診療内容の詳細な暴露</li>
+                    <li><strong>スパム・なりすまし:</strong> 実際の患者でない者による投稿</li>
+                    <li><strong>ポリシー違反:</strong> Googleの禁止コンテンツポリシーに抵触</li>
+                    <li><strong>脅迫的内容:</strong> 暴力や危害を示唆する表現</li>
+                </ul>
+            </div>
+            
+            <div class="criteria-list" style="margin-top: 25px;">
+                <h4>削除が困難な口コミ</h4>
+                <ul>
+                    <li>主観的な感想や評価(「態度が悪い」「対応が冷たい」など)</li>
+                    <li>具体性に乏しい批判</li>
+                    <li>実際の体験に基づく率直な意見</li>
+                    <li>低評価の星のみ(コメントなし)</li>
+                </ul>
+                <p style="margin-top: 15px; color: #718096; font-size: 14px;">※ これらの場合は削除ではなく、適切なオーナー返信による対応をご提案いたします。</p>
+            </div>
+        </div>
+
+        <!-- 料金プラン -->
+        <div class="section pricing">
+            <h2 class="section-title">料金プラン</h2>
+            <p style="color: #4a5568; margin-bottom: 30px; text-align: center; font-size: 16px;">貴院の状況とご予算に応じて、最適なプランをご提案いたします。</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-title">MEO基本プラン</div>
+                    <div class="pricing-amount">¥50,000<span>/月</span></div>
+                    <ul class="pricing-features">
+                        <li>ビジネスプロフィール最適化</li>
+                        <li>月4回の定期投稿</li>
+                        <li>口コミモニタリング</li>
+                        <li>月次レポート提供</li>
+                        <li>競合分析(四半期)</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="pricing-title">総合対策プラン</div>
+                    <div class="pricing-amount">¥80,000<span>/月</span></div>
+                    <ul class="pricing-features">
+                        <li><strong>MEO基本プランの全内容</strong></li>
+                        <li>口コミ返信代行(月10件まで)</li>
+                        <li>口コミ削除精査・申請代行</li>
+                        <li>ポジティブ口コミ獲得施策</li>
+                        <li>クライシス対応サポート</li>
+                        <li>電話サポート(営業時間内)</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-title">口コミ削除<br>スポット対応</div>
+                    <div class="pricing-amount">¥100,000<span>/件</span></div>
+                    <ul class="pricing-features">
+                        <li><strong>完全成功報酬型</strong></li>
+                        <li>削除成功時のみ料金発生</li>
+                        <li>口コミ1件の精査・分析</li>
+                        <li>削除可能性の法的判断</li>
+                        <li>Google申請書類作成</li>
+                        <li>削除申請代行・進捗報告</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 25px; background-color: #fff; border-radius: 8px; border: 2px solid #e2e8f0;">
+                <h3 style="color: #2d3748; margin-bottom: 15px; font-size: 18px;">💡 初期費用について</h3>
+                <p style="color: #4a5568; line-height: 1.7;">MEO基本プラン・総合対策プランともに、<strong>初期費用は無料</strong>です。詳細な現状分析、最適化戦略の策定、初期設定作業もすべて月額料金に含まれております。</p>
+            </div>
+        </div>
+
+        <!-- 実施フロー -->
+        <div class="section flow">
+            <h2 class="section-title">実施フロー</h2>
+            
+            <div class="flow-steps">
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>無料ヒアリング・現状診断</h3>
+                        <p>貴院の現状、課題、目標をお伺いし、Googleビジネスプロフィールと口コミの詳細分析を実施。改善ポイントと具体的な施策をご提案いたします。</p>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>お見積り・プラン決定</h3>
+                        <p>分析結果をもとに、最適なプランとお見積りをご提示。貴院のご予算とニーズに合わせてカスタマイズも可能です。</p>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>契約・初期設定</h3>
+                        <p>ご契約後、Googleビジネスプロフィールの管理権限共有、各種設定、初期最適化作業を実施します。(約1〜2週間)</p>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>運用開始・口コミ対応</h3>
+                        <p>定期投稿、口コミモニタリング、削除申請などの継続的な運用を開始。問題のある口コミには迅速に対応いたします。</p>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>効果測定・改善</h3>
+                        <p>月次レポートで効果を可視化。検索順位、アクセス数、口コミ状況などをモニタリングし、継続的な改善を実施します。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 実績 -->
+        <div class="section achievements">
+            <h2 class="section-title">H2technology の実績</h2>
+            <p style="color: #4a5568; margin-bottom: 30px; text-align: center; font-size: 16px;">医療機関を中心に、多くのクライアント様のデジタルマーケティングをサポートしています。</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">2000+</div>
+                    <div class="stat-label">MEO対策実績</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">80%</div>
+                    <div class="stat-label">上位3位以内達成率</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">医療機関の支援実績</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">9-18時</div>
+                    <div class="stat-label">口コミ対応時間</div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 30px; background-color: #f7fafc; border-radius: 8px;">
+                <h3 style="color: #2d3748; margin-bottom: 20px; font-size: 20px;">当社の強み</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                    <div>
+                        <h4 style="color: #4a5568; margin-bottom: 10px;">医療業界特化</h4>
+                        <p style="color: #718096; font-size: 14px;">医療機関特有の課題と規制を理解した上でのサポート</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #4a5568; margin-bottom: 10px;">法的知識</h4>
+                        <p style="color: #718096; font-size: 14px;">医療広告ガイドライン、個人情報保護法に準拠した運用</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #4a5568; margin-bottom: 10px;">迅速対応</h4>
+                        <p style="color: #718096; font-size: 14px;">営業時間内(9時〜18時)のネガティブ口コミへの迅速な初動対応</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #4a5568; margin-bottom: 10px;">透明性</h4>
+                        <p style="color: #718096; font-size: 14px;">現実的な見込みと詳細なレポートによる進捗共有</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- フッター -->
+        <div class="footer">
+            <p>株式会社H2technology<br>MEO対策・デジタルマーケティング</p>
+            <p style="margin-top: 15px; font-size: 12px;">本提案書は近江今津駅前メンタルクリニック様専用に作成されたものです</p>
+        </div>
+    </div>
+</body>
+</html>
